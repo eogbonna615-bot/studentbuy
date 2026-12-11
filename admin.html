@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | StudentBuy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="seller.css">
+</head>
+<body>
+    <header class="dashboard-header">
+        <a href="sell.html" class="dashboard-brand">StudentBuy Admin</a>
+        <button id="admin-sign-out" type="button" hidden>Sign out</button>
+    </header>
+
+    <main id="admin-login" class="access-message">
+        <h1>Administrator sign in</h1>
+        <form id="admin-login-form" class="dashboard-form">
+            <label class="wide">Email<input name="email" type="email" required></label>
+            <label class="wide">Password<input name="password" type="password" minlength="12" required></label>
+            <button class="wide" type="submit">Sign in</button>
+            <p id="admin-login-status" class="wide" role="alert"></p>
+        </form>
+    </main>
+
+    <main id="admin-shell" class="dashboard-shell" hidden>
+        <section class="dashboard-hero">
+            <div>
+                <span class="section-eyebrow">Administration</span>
+                <h1>Platform dashboard</h1>
+            </div>
+        </section>
+        <section class="metric-grid">
+            <article><span>Total users</span><strong id="admin-users">0</strong></article>
+            <article><span>Total sellers</span><strong id="admin-sellers">0</strong></article>
+            <article><span>Total products</span><strong id="admin-products">0</strong></article>
+            <article><span>Total sales</span><strong id="admin-sales">0</strong></article>
+            <article><span>Revenue</span><strong id="admin-revenue">R0.00</strong></article>
+            <article><span>Commission</span><strong id="admin-commission">R0.00</strong></article>
+            <article><span>Pending orders</span><strong id="admin-pending">0</strong></article>
+            <article><span>Activity</span><strong id="admin-activity">Live</strong></article>
+        </section>
+        <section class="dashboard-panel">
+            <h2>Seller management</h2>
+            <div id="admin-seller-list" class="table-list"></div>
+        </section>
+        <section class="dashboard-panel">
+            <h2>Product moderation</h2>
+            <div id="admin-product-list" class="table-list"></div>
+        </section>
+        <section class="dashboard-panel">
+            <h2>User management</h2>
+            <div id="admin-user-list" class="table-list"></div>
+        </section>
+        <section class="dashboard-panel">
+            <h2>Order monitoring</h2>
+            <div id="admin-order-list" class="table-list"></div>
+        </section>
+        <section class="dashboard-panel">
+            <h2>Fraud and abuse audit log</h2>
+            <div id="admin-audit-list" class="table-list"></div>
+        </section>
+    </main>
+    <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+services:
+  - type: web
+    name: student-buy
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    preDeployCommand: npm run db:migrate && npm run db:seed-admin
+    healthCheckPath: /api/ready
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3000
+      - key: DATABASE_URL
+        fromDatabase:
+          name: student-buy-db
+          property: connectionString
+      - key: PUBLIC_ORIGIN
+        value: https://studentbuy.co.za
+      - key: ADMIN_API_TOKEN
+        generateValue: true
+      - key: ADMIN_NAME
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
+      - key: TRUSTED_PROXY_IPS
+        value: "*"
+      - key: PAYFAST_MERCHANT_ID
+        sync: false
+      - key: PAYFAST_MERCHANT_KEY
+        sync: false
+      - key: PAYFAST_PASSPHRASE
+        sync: false
+      - key: PAYFAST_SANDBOX
+        value: false
+      - key: PAYFAST_NOTIFY_URL
+        value: https://studentbuy.co.za/api/payments/payfast/notify
+      - key: PAYFAST_RETURN_URL
+        value: https://studentbuy.co.za/#orders
+      - key: PAYFAST_CANCEL_URL
+        value: https://studentbuy.co.za/#product-upload
+      - key: PAYFAST_ALLOWED_IPS
+        value: "197.97.145.144/28,41.74.179.192/27,102.216.36.0/28,102.216.36.128/28,144.126.193.139"
+      - key: OBJECT_STORAGE_BUCKET
+        sync: false
+      - key: OBJECT_STORAGE_REGION
+        sync: false
+      - key: OBJECT_STORAGE_ENDPOINT
+        sync: false
+      - key: OBJECT_STORAGE_ACCESS_KEY_ID
+        sync: false
+      - key: OBJECT_STORAGE_SECRET_ACCESS_KEY
+        sync: false
+      - key: OBJECT_STORAGE_PUBLIC_BASE_URL
+        sync: false
+      - key: EMAIL_API_URL
+        sync: false
+      - key: EMAIL_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: MALWARE_SCAN_URL
+        sync: false
+      - key: MALWARE_SCAN_API_KEY
+        sync: false
+
+  - type: worker
+    name: student-buy-email-worker
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    dockerCommand: npm run email-worker
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: student-buy-db
+          property: connectionString
+      - key: EMAIL_API_URL
+        sync: false
+      - key: EMAIL_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+
+databases:
+  - name: student-buy-db
+    databaseName: studentbuy
+    user: studentbuy

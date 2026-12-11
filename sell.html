@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sell It</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" >
+     <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">   
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section id="header">
+        <img src="images/logow.png" alt="Logo" width="150">
+        <div>
+            <ul id="navbar">
+                <li><span class="active">Product</span></li>
+                <li><span>Shop</span></li>
+                <li><span>Blog</span></li>
+                <li><span>About</span></li>
+                <li><span>Contact</span></li>
+                <li><a href="seller.html">Seller dashboard</a></li>
+                <li id="lg-bag">
+                    <button class="cart-toggle" type="button" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="cart-count" aria-live="polite">0</span>
+                    </button>
+                </li>
+                <button type="button" id="close" aria-label="Close navigation">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </ul>
+        </div>
+        <div class="mobile">
+            <button class="cart-toggle" type="button" aria-label="Open shopping cart" aria-controls="cart-drawer" aria-expanded="false">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-count" aria-live="polite">0</span>
+            </button>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+
+    <div class="cart-overlay" hidden></div>
+    <aside id="cart-drawer" class="cart-drawer" aria-hidden="true" aria-labelledby="cart-title">
+        <div class="cart-header">
+            <h2 id="cart-title">Your Cart</h2>
+            <button class="cart-close" type="button" aria-label="Close shopping cart">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="cart-items" aria-live="polite"></div>
+        <div class="cart-footer">
+            <div class="cart-subtotal">
+                <span>Subtotal</span>
+                <strong>R0.00</strong>
+            </div>
+            <button class="checkout-btn" type="button" disabled>Proceed to checkout</button>
+        </div>
+    </aside>
+
+    <div class="wishlist-overlay" hidden></div>
+    <aside id="wishlist-drawer" class="wishlist-drawer" aria-hidden="true" aria-labelledby="wishlist-title">
+        <div class="wishlist-header">
+            <div>
+                <span class="section-eyebrow">Saved for later</span>
+                <h2 id="wishlist-title">My Wishlist</h2>
+            </div>
+            <button class="wishlist-close" type="button" aria-label="Close wishlist">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <div class="wishlist-items" aria-live="polite"></div>
+    </aside>
+
+    <div class="checkout-modal" hidden role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+        <div class="checkout-modal-content">
+            <button class="checkout-close" type="button" aria-label="Close checkout confirmation">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2 id="checkout-title">Continue to secure payment</h2>
+                <p>Review your cart total and continue to PayFast. Your order is only confirmed after payment verification.</p>
+            <div class="checkout-total">Total: <strong>R0.00</strong></div>
+                <button class="confirm-order-btn" type="button">Continue to PayFast</button>
+        </div>
+    </div>
+
+    <section id="hero">
+
+    <img src="Simages/hero.jpg" id="game" alt="Hero Image">
+
+    <h4 class="small"></h4>
+
+<h2 class="large">Become an Entrepreneur.</h2>
+
+<div class="hero-content">
+    <h1>Affordable products</h1>
+    <p>Products sold by students. To students.</p>
+    <button id="hero-shop-button" class="btn" type="button">Upload a Product</button>
+</div>
+
+</section>
+
+<section id="feature-details">
+    <h2>Why Choose Student Buy?</h2>
+
+    <div class="detail-card">
+        <img src="images/package.png" alt="">
+        <div class="detail-text">
+            <h3>Premium Packaging</h3>
+            <p>All our products are packaged <strong>carefully and professionally</strong>
+            to ensure they reach you in perfect condition.
+            Our premium presentation also makes every purchase
+            <strong>ideal for gifting</strong> to friends and loved ones.
+            </p>
+        </div>
+    </div>
+
+    <div class="detail-card">
+        <img src="images/rands.jpg" alt="">
+        <div class="detail-text">
+            <h3>Affordable Prices</h3>
+            <p>We believe quality products should be accessible to everyone.
+            That's why we offer products at <strong>competitive and affordable prices</strong>,
+            allowing you to enjoy premium experiences without overstretching your budget.
+            </p>
+        </div>
+    </div>
+    <div class="detail-card">
+        <img src="images/safe.jpg" alt="">
+        <div class="detail-text">
+            <h3>Safe and Secure</h3>
+            <p>Your privacy and security matter to us.
+            We carefully verify our sellers and protect customer information to create a
+            <strong>safe and reliable shopping experience</strong> for every order.
+            </p>
+        </div>
+    </div>
+
+    <div class="detail-card">
+        <img src="images/communication.jpg" alt="">
+        <div class="detail-text">
+            <h3>Consistent Communication</h3>
+            <p>From order confirmation to delivery, we keep you informed every step of the way.
+            You'll receive updates about your purchase so you always know</p>
+        </div>
+    </div>
+
+    <div class="detail-card">
+        <img src="images/review.jpg" alt="">
+        <div class="detail-text">
+            <h3>Review Orientated</h3>
+            <p> Our platform encourages customers to share
+            <strong>honest reviews and ratings</strong>.
+            This helps future buyers make informed decisions while allowing us to
+            continuously improve our products and services.
+            </p>
+        </div>
+    </div>
+
+
+</section>
+
+<section id="product1" class="section-p1 marketplace-section">
+    <div class="upload-heading">
+        <span class="section-eyebrow">Student marketplace</span>
+        <h2>Browse products</h2>
+        <p>Search verified student sellers and campus businesses.</p>
+    </div>
+    <div class="marketplace-controls">
+        <label for="marketplace-search">Search</label>
+        <input id="marketplace-search" type="search" placeholder="Search products...">
+        <label for="marketplace-category">Category</label>
+        <select id="marketplace-category">
+            <option value="">All categories</option>
+        </select>
+    </div>
+    <div id="product-grid" class="product-grid" aria-live="polite"></div>
+</section>
+
+<section id="product-upload" class="section-p1">
+    <div class="upload-heading">
+        <span class="section-eyebrow">Seller dashboard</span>
+        <h2>Upload a product</h2>
+        <p>Complete the details below and add clear images so buyers know exactly what you are selling.</p>
+    </div>
+
+    <form id="product-upload-form" class="product-upload-form">
+        <div class="upload-field">
+            <label for="product-name">Product name</label>
+            <input id="product-name" name="name" type="text" maxlength="80" required>
+        </div>
+
+        <div class="upload-field">
+            <label for="product-category">Product type</label>
+            <select id="product-category" name="categoryId" required>
+                <option value="">Select a product type</option>
+                <option value="food">Food &amp; Beverages</option>
+                <option value="books">Books &amp; Academic Materials</option>
+                <option value="stationery">Stationery &amp; Study Supplies</option>
+                <option value="electronics">Electronics &amp; Technology</option>
+                <option value="fashion">Clothing &amp; Fashion</option>
+                <option value="toiletries">Toiletries &amp; Personal Care</option>
+                <option value="services">Services</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="upload-field">
+            <label for="product-price">Price (R)</label>
+            <input id="product-price" name="price" type="number" min="0" step="0.01" required>
+        </div>
+
+        <div class="upload-field">
+            <label for="product-condition">Condition</label>
+            <select id="product-condition" name="condition" required>
+                <option value="">Select a condition</option>
+                <option value="new">New</option>
+                <option value="like-new">Like New</option>
+                <option value="good">Good</option>
+                <option value="fair">Fair</option>
+                <option value="used">Used</option>
+            </select>
+        </div>
+
+        <div class="upload-field">
+            <label for="product-quantity">Quantity</label>
+            <input id="product-quantity" name="quantity" type="number" min="1" step="1" value="1" required>
+        </div>
+
+        <div class="upload-field">
+            <label for="product-delivery">Delivery option</label>
+            <select id="product-delivery" name="delivery" required>
+                <option value="">Select a delivery option</option>
+                <option value="collection">Collection only</option>
+                <option value="on-campus">On-campus delivery</option>
+                <option value="local">Local delivery</option>
+                <option value="shipping">Shipping available</option>
+            </select>
+        </div>
+
+        <div class="upload-field upload-field-wide">
+            <label for="product-description">Description</label>
+            <textarea id="product-description" name="description" rows="5" maxlength="1000" required></textarea>
+        </div>
+
+        <div class="upload-field upload-field-wide">
+            <label for="product-images">Product images</label>
+            <input id="product-images" name="images" type="file" accept="image/*" multiple required>
+            <small>Upload at least one clear image. You can select multiple images.</small>
+            <div id="product-image-preview" class="product-image-preview" aria-live="polite"></div>
+        </div>
+
+        <div class="upload-actions upload-field-wide">
+            <button type="submit" class="upload-submit">Upload product</button>
+            <p id="product-upload-status" class="product-upload-status" role="status" aria-live="polite"></p>
+        </div>
+    </form>
+</section>
+
+<section id="orders" class="section-p1 order-section">
+    <div class="upload-heading">
+        <span class="section-eyebrow">Your account</span>
+        <h2>Order history</h2>
+        <p>Track payment and fulfilment status for your purchases.</p>
+    </div>
+    <div id="order-list" class="order-list" aria-live="polite"></div>
+</section>
+
+<section id="blog" class="blog-section section-p1">
+    <div class="blog-heading">
+        <div>
+            <span class="section-eyebrow">Student Buy updates</span>
+            <h2>Blog &amp; News</h2>
+            <p>Marketplace announcements, student stories, selling tips, and platform updates.</p>
+        </div>
+        <span class="blog-update-count">Latest updates</span>
+    </div>
+
+    <div class="blog-grid">
+        <article class="blog-card featured-blog-card">
+            <div class="blog-card-meta">
+                <span>Marketplace Update</span>
+                <time datetime="2026-12-10">10 December 2026</time>
+            </div>
+            <h3>Welcome to the Student Buy Marketplace</h3>
+            <p>Discover products and services from students, student businesses, and campus clubs in one easy-to-browse marketplace.</p>
+        </article>
+
+        <article class="blog-card">
+            <div class="blog-card-meta">
+                <span>Seller Tips</span>
+                <time datetime="2026-12-08">8 December 2026</time>
+            </div>
+            <h3>How to Create a Listing Buyers Can Trust</h3>
+            <p>Use clear photos, accurate descriptions, honest conditions, and transparent delivery information to help buyers decide confidently.</p>
+        </article>
+
+        <article class="blog-card">
+            <div class="blog-card-meta">
+                <span>Safety</span>
+                <time datetime="2026-12-05">5 December 2026</time>
+            </div>
+            <h3>Safer Campus Collection and Delivery</h3>
+            <p>Choose public campus meeting points, confirm details in advance, and keep records of payments and delivery arrangements.</p>
+        </article>
+    </div>
+</section>
+
+<footer class="section-p1">
+    <div id="footer-contact-details" class="col">
+        <img src="images/mon.png" alt="Logo" width="100">
+        <h4>Contact</h4>
+        <p> <strong>Information and Enquiries:</strong> info@studentbuy.co.za</p>
+        <p> <strong>Phone:</strong> </p>
+        <p> <strong>Hours</strong> 10:00 AM - 07:00 PM MON-FRI</p>
+    </div>
+    <div class="col">
+        <h4>About</h4>
+        <a href="AboutUs.pdf" target="_blank" rel="noopener noreferrer">About us</a>
+        <a href="DeliveryInformation.pdf" target="_blank" rel="noopener noreferrer">Delivery Information</a>
+        <a href="PrivacyPolicy.pdf" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+        <a href="Terms&amp;Conditions.pdf" target="_blank" rel="noopener noreferrer">Terms &amp; Conditions</a>
+        <a href="SellerPolicy.pdf" target="_blank" rel="noopener noreferrer">Seller Policy</a>
+        <a href="PR&amp;D.pdf" target="_blank" rel="noopener noreferrer">Payment, Refund &amp; Dispute Policy</a>
+        <a id="footer-contact-link" href="#contact-us">Contact Us</a>
+    </div>
+    <div class="col account-links">
+        <h4>Account</h4>
+        <button id="sign-in-button" class="footer-account-button" type="button">Sign In</button>
+        <p id="account-status" class="account-status" hidden></p>
+        <button id="sign-out-button" class="footer-account-button sign-out-button" type="button" hidden>Sign Out</button>
+        <button id="footer-view-cart" class="footer-account-button" type="button">View Cart</button>
+        <button id="footer-view-wishlist" class="footer-account-button" type="button">My Wishlist <span class="wishlist-count">0</span></button>
+        <a href="#orders">Track My Orders</a>
+        <a href="Help.html" target="_blank" rel="noopener noreferrer">Help</a>
+    </div>
+    <div class="copyright">
+        <p>© 2027 King Sheriff. All Rights Reserved. Helping Students, Entrepreneurs, and Businesses Grow Together.</p>
+    </div>
+    
+</footer>
+
+<div class="sign-in-modal" hidden role="dialog" aria-modal="true" aria-labelledby="sign-in-title">
+    <div class="sign-in-modal-content">
+        <button class="sign-in-close" type="button" aria-label="Close sign in">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <span class="section-eyebrow">Student account</span>
+        <h2 id="sign-in-title">Sign in to continue</h2>
+        <p>Register or sign in to upload products and complete purchases.</p>
+        <form id="sign-in-form" novalidate>
+            <label for="auth-mode">Account action</label>
+            <select id="auth-mode" name="mode">
+                <option value="register">Create account</option>
+                <option value="login">Sign in</option>
+            </select>
+
+            <label for="account-role">Account type</label>
+            <select id="account-role" name="role">
+                <option value="customer">Customer</option>
+                <option value="seller">Seller</option>
+            </select>
+
+            <label for="sign-in-name">Full name</label>
+            <input id="sign-in-name" name="name" type="text" autocomplete="name" minlength="2" required>
+
+            <label for="sign-in-email">Email address</label>
+            <input id="sign-in-email" name="email" type="email" autocomplete="email" required>
+
+            <label id="store-name-label" for="store-name" hidden>Store name</label>
+            <input id="store-name" name="storeName" type="text" maxlength="120" hidden>
+
+            <label for="sign-in-password">Password</label>
+            <div class="password-field">
+                <input id="sign-in-password" name="password" type="password" autocomplete="current-password" minlength="12" maxlength="128" required>
+                <button class="password-toggle" type="button" aria-label="Show password"><i class="fa-solid fa-eye"></i></button>
+            </div>
+
+            <p class="sign-in-error" role="alert" hidden></p>
+            <button class="sign-in-submit" type="submit">Sign In</button>
+            <button id="forgot-password-button" class="footer-account-button" type="button">Forgot password?</button>
+            <small>Use a unique 12–128 character passphrase. Never reuse a password from another service.</small>
+        </form>
+
+        <form id="password-reset-form" hidden novalidate>
+            <label for="reset-password">New passphrase</label>
+            <input id="reset-password" name="password" type="password" autocomplete="new-password" minlength="12" maxlength="128" required>
+            <button type="submit">Reset password</button>
+        </form>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
